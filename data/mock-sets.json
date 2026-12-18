@@ -1,0 +1,96 @@
+{
+  "rubricDimensions": [
+    {
+      "id": "politicalStanding",
+      "label": "政治站位与导向",
+      "description": "马克思主义新闻观、“48字职责使命”、党性与人民性统一、“时度效”把关及资本市场“政治性、人民性”认知。",
+      "anchors": {
+        "1": "触碰导向红线或表述严重失范",
+        "2": "套话空洞，缺乏与财经报道的结合",
+        "3": "立场正确，能基本贴合党媒基调",
+        "4": "能自然将国家大局与投资者立场融为一体",
+        "5": "站位高远、分寸极稳，兼具权威公信力与建设性视野"
+      }
+    },
+    {
+      "id": "financeExpertise",
+      "label": "财经专业度",
+      "description": "对2025–2026宏观政策、资本市场基础制度、财报读数与上市公司/资管一线案例的精准运用。",
+      "anchors": {
+        "1": "出现明显金融/财报概念错误（如混淆注册制、百分点、注销回购）",
+        "2": "停留在泛泛常识，无具体数据与案例支撑",
+        "3": "概念准确，能引用1个基本政策或行业事实",
+        "4": "能穿透财务/制度逻辑，熟练引用2025–2026真实数据与标杆案例",
+        "5": "兼具宏观纵深与微观排雷眼力，展现成熟证券记者水准"
+      }
+    },
+    {
+      "id": "logicExpression",
+      "label": "逻辑表达与节奏",
+      "description": "结论先行、分点清晰、语言干练不啰嗦、在限时压力下保持从容稳健的仪态与语速。",
+      "anchors": {
+        "1": "思路散乱、严重超时或多次卡顿冷场",
+        "2": "铺垫过长、重点模糊，听众难以抓取主旨",
+        "3": "结构较清晰，基本在限定时间内完成回答",
+        "4": "15秒亮结论、分点推进流畅，语言简明有说服力",
+        "5": "节奏精准如新闻播报与深度评述，收放自如、金句凝练"
+      }
+    },
+    {
+      "id": "roleFit",
+      "label": "中证报岗位匹配度",
+      "description": "对中证报社情（企业性质、金牛生态、中证金牛座、传闻求证、大模型）的了解及“记者视角”落地度。",
+      "anchors": {
+        "1": "对中证报定位存在事实性认知错误或明显排斥岗位节奏",
+        "2": "仅泛泛表达意愿，缺乏对中证报产品与采编实务的了解",
+        "3": "了解基本社情，能联系自身经历说明求职动机",
+        "4": "能自然嵌入中证报具体栏目/战略并给出记者实操切口",
+        "5": "呈现“准中证报同事”的成熟心态、长期主义承诺与即战力"
+      }
+    }
+  ],
+  "sets": [
+    {
+      "id": "mock-csj-standard",
+      "title": "套卷一：中证报文字记者全真标准卷（5题）",
+      "subtitle": "还原 2027 届新华社直属企业“一轮定胜负”面试高频组合：动机 + 社情产品 + 作品集 + 伦理红线 + 最新热点",
+      "estimatedMinutes": 20,
+      "difficulty": "进阶",
+      "questionItems": [
+        { "questionId": "q-l1-i05", "prepSeconds": 30, "answerSeconds": 180 },
+        { "questionId": "q-l1-i06", "prepSeconds": 30, "answerSeconds": 180 },
+        { "questionId": "q-l1-i07", "prepSeconds": 30, "answerSeconds": 180 },
+        { "questionId": "q-l1-i08", "prepSeconds": 45, "answerSeconds": 180 },
+        { "questionId": "q-l3-i03", "prepSeconds": 45, "answerSeconds": 180 }
+      ]
+    },
+    {
+      "id": "mock-csj-pressure",
+      "title": "套卷二：资本市场硬核专业压力卷（5题）",
+      "subtitle": "重现 2017 中证报 5 进 2 连环专业追问 + 公关删稿压力面 + 2026 先行赔付与 AI 挑战",
+      "estimatedMinutes": 22,
+      "difficulty": "高压",
+      "questionItems": [
+        { "questionId": "q-l1-i01", "prepSeconds": 45, "answerSeconds": 180 },
+        { "questionId": "q-l1-i02", "prepSeconds": 45, "answerSeconds": 180 },
+        { "questionId": "q-l1-i03", "prepSeconds": 20, "answerSeconds": 150 },
+        { "questionId": "q-l1-i09", "prepSeconds": 45, "answerSeconds": 180 },
+        { "questionId": "q-l2-i01", "prepSeconds": 30, "answerSeconds": 180 }
+      ]
+    },
+    {
+      "id": "mock-xinhua-comprehensive",
+      "title": "套卷三：新华社采编综合与群面演练卷（5题）",
+      "subtitle": "覆盖马克思主义新闻观 48 字、十年忠诚度压力题、抽纸条职场情景、时度效平衡与群面 4 分钟陈述",
+      "estimatedMinutes": 24,
+      "difficulty": "高压",
+      "questionItems": [
+        { "questionId": "q-l3-i04", "prepSeconds": 30, "answerSeconds": 180 },
+        { "questionId": "q-l3-i01", "prepSeconds": 30, "answerSeconds": 180 },
+        { "questionId": "q-l3-i02", "prepSeconds": 30, "answerSeconds": 150 },
+        { "questionId": "q-l3-i05", "prepSeconds": 45, "answerSeconds": 180 },
+        { "questionId": "q-l3-i06", "prepSeconds": 60, "answerSeconds": 240 }
+      ]
+    }
+  ]
+}
